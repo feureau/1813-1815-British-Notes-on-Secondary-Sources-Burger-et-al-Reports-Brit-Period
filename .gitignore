@@ -6,6 +6,7 @@
 *.MOV
 *.mov
 raw/
+cr3/
 
 # Python & IDE
 __pycache__/
