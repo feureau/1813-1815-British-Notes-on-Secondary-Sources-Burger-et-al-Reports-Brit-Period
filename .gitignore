@@ -1,0 +1,20 @@
+# Raw camera files and videos (too large for GitHub / GitHub Pages)
+*.CR3
+*.cr3
+*.MP4
+*.mp4
+*.MOV
+*.mov
+raw/
+
+# Python & IDE
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# OS & temporary files
+Thumbs.db
+.DS_Store
+*.tmp
+scratch/
